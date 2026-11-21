@@ -1,0 +1,3801 @@
+Reading pref.tcl
+
+# 2021.2_1
+
+# do run.do 20
+# 20
+# random_test hazard_test branch_test
+# /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2
+# /home/eda/siemens/questasim/questasim/linux_x86_64/../verilog_src/uvm-1.2/src
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# ../adder.v ../alu.v ../alu_control.v ../branch_selector.v ../control_unit.v ../Data_Memory.v ../ex_mem.v ../flush.v ../id_ex.v ../if_id.v ../IMEM.v ../mem_wb.v ../mip_datapath.v ../PC.v ../Register_File.v ../Sign_Extend.v ../Stall.v ../Zero_Extend.v
+# QuestaSim-64 vlog 2021.2_1 Compiler 2021.05 May 15 2021
+# Start time: 15:31:06 on Nov 21,2026
+# vlog -sv -timescale 1ns/1ps "+cover" -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 "+incdir+/home/eda/siemens/questasim/questasim/linux_x86_64/../verilog_src/uvm-1.2/src" ../adder.v ../alu.v ../alu_control.v ../branch_selector.v ../control_unit.v ../Data_Memory.v ../ex_mem.v ../flush.v ../id_ex.v ../if_id.v ../IMEM.v ../mem_wb.v ../mip_datapath.v ../PC.v ../Register_File.v ../Sign_Extend.v ../Stall.v ../Zero_Extend.v ../verif/mips_tb_pkg.sv ../verif/mips_assertions.sv ../verif/mips_coverage.sv wb_if.sv mips_uvm_pkg.sv tb_top.sv 
+# -- Compiling module adder
+# -- Compiling module alu
+# -- Compiling module alu_control
+# -- Compiling module branch_selector
+# -- Compiling module control_unit
+# -- Compiling module Data_Memory
+# -- Compiling module ex_mem
+# -- Compiling module flush
+# -- Compiling module id_ex
+# -- Compiling module if_id
+# -- Compiling module IMEM
+# -- Compiling module mem_wb
+# -- Compiling module mip_datapath
+# -- Compiling module PC
+# -- Compiling module Register_File
+# -- Compiling module Sign_Extend
+# -- Compiling module Stall
+# -- Compiling module Zero_Extend
+# -- Compiling package mips_tb_pkg
+# -- Compiling module mips_assertions
+# -- Importing package mips_tb_pkg
+# -- Compiling module mips_coverage
+# -- Compiling interface wb_if
+# -- Compiling package mips_uvm_pkg
+# -- Importing package /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2.uvm_pkg (uvm-1.2 Built-in)
+# -- Compiling module tb_top
+# -- Importing package mips_uvm_pkg
+# 
+# Top level modules:
+# 	adder
+# 	Zero_Extend
+# 	tb_top
+# End time: 15:31:07 on Nov 21,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 1 work.tb_top "+UVM_TESTNAME=random_test" 
+# Start time: 15:31:07 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# //  Questa Sim-64
+# //  Version 2021.2_1 linux_x86_64 May 15 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test random_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 40 instructions, expecting 26 register writes and 3 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1100000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1100000: uvm_test_top.sb [SB] checked 26 register writes and 3 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1100000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1100 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 91.08 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:31:12 on Nov 21,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 2 work.tb_top "+UVM_TESTNAME=random_test" 
+# Start time: 15:31:12 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test random_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 35 instructions, expecting 23 register writes and 2 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 820000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 820000: uvm_test_top.sb [SB] checked 23 register writes and 2 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 820000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 820 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 88.28 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:31:16 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 3 work.tb_top "+UVM_TESTNAME=random_test" 
+# Start time: 15:31:16 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test random_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 15 instructions, expecting 8 register writes and 1 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 440000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 440000: uvm_test_top.sb [SB] checked 8 register writes and 1 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 440000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 440 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 74.48 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:31:20 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 4 work.tb_top "+UVM_TESTNAME=random_test" 
+# Start time: 15:31:20 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test random_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 59 instructions, expecting 39 register writes and 5 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1300000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1300000: uvm_test_top.sb [SB] checked 39 register writes and 5 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1300000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1300 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 94.51 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:31:24 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 5 work.tb_top "+UVM_TESTNAME=random_test" 
+# Start time: 15:31:24 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test random_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 58 instructions, expecting 33 register writes and 7 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1480000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1480000: uvm_test_top.sb [SB] checked 33 register writes and 7 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1480000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1480 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 96.36 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:31:29 on Nov 21,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 6 work.tb_top "+UVM_TESTNAME=random_test" 
+# Start time: 15:31:29 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test random_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 57 instructions, expecting 37 register writes and 6 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1360000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1360000: uvm_test_top.sb [SB] checked 37 register writes and 6 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1360000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1360 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 92.66 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:31:33 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 7 work.tb_top "+UVM_TESTNAME=random_test" 
+# Start time: 15:31:33 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test random_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 80 instructions, expecting 50 register writes and 15 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1800000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1800000: uvm_test_top.sb [SB] checked 50 register writes and 15 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1800000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1800 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 93.27 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:31:37 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 8 work.tb_top "+UVM_TESTNAME=random_test" 
+# Start time: 15:31:37 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test random_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 29 instructions, expecting 21 register writes and 2 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 700000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 700000: uvm_test_top.sb [SB] checked 21 register writes and 2 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 700000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 700 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 81.04 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:31:42 on Nov 21,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 9 work.tb_top "+UVM_TESTNAME=random_test" 
+# Start time: 15:31:42 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test random_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 62 instructions, expecting 44 register writes and 4 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1440000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1440000: uvm_test_top.sb [SB] checked 44 register writes and 4 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1440000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1440 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 91.14 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:31:47 on Nov 21,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 10 work.tb_top "+UVM_TESTNAME=random_test" 
+# Start time: 15:31:47 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test random_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 30 instructions, expecting 22 register writes and 1 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 720000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 720000: uvm_test_top.sb [SB] checked 22 register writes and 1 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 720000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 720 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 90.47 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:31:51 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 11 work.tb_top "+UVM_TESTNAME=random_test" 
+# Start time: 15:31:51 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test random_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 38 instructions, expecting 26 register writes and 4 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 960000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 960000: uvm_test_top.sb [SB] checked 26 register writes and 4 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 960000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 960 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 87.95 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:31:55 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 12 work.tb_top "+UVM_TESTNAME=random_test" 
+# Start time: 15:31:55 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test random_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 47 instructions, expecting 28 register writes and 4 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1060000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1060000: uvm_test_top.sb [SB] checked 28 register writes and 4 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1060000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1060 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 89.63 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:32:00 on Nov 21,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 13 work.tb_top "+UVM_TESTNAME=random_test" 
+# Start time: 15:32:00 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test random_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 78 instructions, expecting 59 register writes and 6 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1920000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1920000: uvm_test_top.sb [SB] checked 59 register writes and 6 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1920000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1920 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 97.14 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:32:04 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 14 work.tb_top "+UVM_TESTNAME=random_test" 
+# Start time: 15:32:04 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test random_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 31 instructions, expecting 17 register writes and 7 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 780000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 780000: uvm_test_top.sb [SB] checked 17 register writes and 7 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 780000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 780 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 86.06 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:32:09 on Nov 21,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 15 work.tb_top "+UVM_TESTNAME=random_test" 
+# Start time: 15:32:09 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test random_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 24 instructions, expecting 15 register writes and 3 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 620000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 620000: uvm_test_top.sb [SB] checked 15 register writes and 3 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 620000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 620 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 71.65 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:32:14 on Nov 21,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 16 work.tb_top "+UVM_TESTNAME=random_test" 
+# Start time: 15:32:14 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test random_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 79 instructions, expecting 48 register writes and 10 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1860000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1860000: uvm_test_top.sb [SB] checked 48 register writes and 10 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1860000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1860 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 97.14 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:32:19 on Nov 21,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 17 work.tb_top "+UVM_TESTNAME=random_test" 
+# Start time: 15:32:19 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test random_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 95 instructions, expecting 55 register writes and 17 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 2080000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 2080000: uvm_test_top.sb [SB] checked 55 register writes and 17 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 2080000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 2080 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 97.14 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:32:23 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 18 work.tb_top "+UVM_TESTNAME=random_test" 
+# Start time: 15:32:23 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test random_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 33 instructions, expecting 21 register writes and 4 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 760000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 760000: uvm_test_top.sb [SB] checked 21 register writes and 4 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 760000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 760 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 89.43 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:32:29 on Nov 21,2026, Elapsed time: 0:00:06
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 19 work.tb_top "+UVM_TESTNAME=random_test" 
+# Start time: 15:32:29 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test random_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 110 instructions, expecting 74 register writes and 8 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 2580000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 2580000: uvm_test_top.sb [SB] checked 74 register writes and 8 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 2580000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 2580 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 96.63 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:32:34 on Nov 21,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 20 work.tb_top "+UVM_TESTNAME=random_test" 
+# Start time: 15:32:34 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test random_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 25 instructions, expecting 17 register writes and 2 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 660000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 660000: uvm_test_top.sb [SB] checked 17 register writes and 2 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 660000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 660 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 84.28 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:32:38 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 1 work.tb_top "+UVM_TESTNAME=hazard_test" 
+# Start time: 15:32:38 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test hazard_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 50 instructions, expecting 42 register writes and 6 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1460000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1460000: uvm_test_top.sb [SB] checked 42 register writes and 6 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1460000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1460 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 88.45 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:32:44 on Nov 21,2026, Elapsed time: 0:00:06
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 2 work.tb_top "+UVM_TESTNAME=hazard_test" 
+# Start time: 15:32:44 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test hazard_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 46 instructions, expecting 34 register writes and 7 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1260000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1260000: uvm_test_top.sb [SB] checked 34 register writes and 7 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1260000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1260 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 90.37 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:32:48 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 3 work.tb_top "+UVM_TESTNAME=hazard_test" 
+# Start time: 15:32:49 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test hazard_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 31 instructions, expecting 20 register writes and 5 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 940000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 940000: uvm_test_top.sb [SB] checked 20 register writes and 5 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 940000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 940 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 88.28 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:32:54 on Nov 21,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 4 work.tb_top "+UVM_TESTNAME=hazard_test" 
+# Start time: 15:32:54 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test hazard_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 80 instructions, expecting 67 register writes and 6 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 2360000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 2360000: uvm_test_top.sb [SB] checked 67 register writes and 6 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 2360000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 2360 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 92.83 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:32:59 on Nov 21,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 5 work.tb_top "+UVM_TESTNAME=hazard_test" 
+# Start time: 15:32:59 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test hazard_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 74 instructions, expecting 57 register writes and 7 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 2100000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 2100000: uvm_test_top.sb [SB] checked 57 register writes and 7 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 2100000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 2100 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 93.94 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:33:03 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 6 work.tb_top "+UVM_TESTNAME=hazard_test" 
+# Start time: 15:33:03 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test hazard_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 66 instructions, expecting 52 register writes and 5 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1920000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1920000: uvm_test_top.sb [SB] checked 52 register writes and 5 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1920000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1920 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 89.90 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:33:07 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 7 work.tb_top "+UVM_TESTNAME=hazard_test" 
+# Start time: 15:33:07 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test hazard_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 92 instructions, expecting 73 register writes and 12 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 2440000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 2440000: uvm_test_top.sb [SB] checked 73 register writes and 12 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 2440000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 2440 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 92.09 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:33:11 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 8 work.tb_top "+UVM_TESTNAME=hazard_test" 
+# Start time: 15:33:11 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test hazard_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 30 instructions, expecting 25 register writes and 2 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 920000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 920000: uvm_test_top.sb [SB] checked 25 register writes and 2 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 920000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 920 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 86.03 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:33:15 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 9 work.tb_top "+UVM_TESTNAME=hazard_test" 
+# Start time: 15:33:15 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test hazard_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 69 instructions, expecting 53 register writes and 6 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1900000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1900000: uvm_test_top.sb [SB] checked 53 register writes and 6 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1900000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1900 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 93.27 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:33:20 on Nov 21,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 10 work.tb_top "+UVM_TESTNAME=hazard_test" 
+# Start time: 15:33:20 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test hazard_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 43 instructions, expecting 37 register writes and 5 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1280000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1280000: uvm_test_top.sb [SB] checked 37 register writes and 5 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1280000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1280 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 81.55 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:33:24 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 11 work.tb_top "+UVM_TESTNAME=hazard_test" 
+# Start time: 15:33:24 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test hazard_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 47 instructions, expecting 34 register writes and 7 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1240000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1240000: uvm_test_top.sb [SB] checked 34 register writes and 7 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1240000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1240 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 95.29 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:33:28 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 12 work.tb_top "+UVM_TESTNAME=hazard_test" 
+# Start time: 15:33:29 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test hazard_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 49 instructions, expecting 35 register writes and 4 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1340000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1340000: uvm_test_top.sb [SB] checked 35 register writes and 4 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1340000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1340 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 91.75 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:33:33 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 13 work.tb_top "+UVM_TESTNAME=hazard_test" 
+# Start time: 15:33:33 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test hazard_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 96 instructions, expecting 81 register writes and 8 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 2600000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 2600000: uvm_test_top.sb [SB] checked 81 register writes and 8 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 2600000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 2600 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 93.94 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:33:38 on Nov 21,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 14 work.tb_top "+UVM_TESTNAME=hazard_test" 
+# Start time: 15:33:38 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test hazard_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 36 instructions, expecting 30 register writes and 2 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1220000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1220000: uvm_test_top.sb [SB] checked 30 register writes and 2 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1220000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1220 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 83.57 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:33:43 on Nov 21,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 15 work.tb_top "+UVM_TESTNAME=hazard_test" 
+# Start time: 15:33:43 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test hazard_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 30 instructions, expecting 24 register writes and 2 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 940000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 940000: uvm_test_top.sb [SB] checked 24 register writes and 2 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 940000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 940 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 91.41 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:33:47 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 16 work.tb_top "+UVM_TESTNAME=hazard_test" 
+# Start time: 15:33:47 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test hazard_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 97 instructions, expecting 74 register writes and 8 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 2720000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 2720000: uvm_test_top.sb [SB] checked 74 register writes and 8 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 2720000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 2720 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 96.53 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:33:51 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 17 work.tb_top "+UVM_TESTNAME=hazard_test" 
+# Start time: 15:33:51 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test hazard_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 102 instructions, expecting 81 register writes and 13 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 2720000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 2720000: uvm_test_top.sb [SB] checked 81 register writes and 13 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 2720000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 2720 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 95.29 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:33:56 on Nov 21,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 18 work.tb_top "+UVM_TESTNAME=hazard_test" 
+# Start time: 15:33:56 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test hazard_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 32 instructions, expecting 25 register writes and 4 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 940000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 940000: uvm_test_top.sb [SB] checked 25 register writes and 4 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 940000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 940 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 79.33 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:34:01 on Nov 21,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 19 work.tb_top "+UVM_TESTNAME=hazard_test" 
+# Start time: 15:34:01 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test hazard_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 130 instructions, expecting 107 register writes and 14 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 3580000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 3580000: uvm_test_top.sb [SB] checked 107 register writes and 14 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 3580000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 3580 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 93.43 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:34:06 on Nov 21,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 20 work.tb_top "+UVM_TESTNAME=hazard_test" 
+# Start time: 15:34:06 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test hazard_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 32 instructions, expecting 26 register writes and 3 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 960000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 960000: uvm_test_top.sb [SB] checked 26 register writes and 3 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 960000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 960 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 78.25 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:34:10 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 1 work.tb_top "+UVM_TESTNAME=branch_test" 
+# Start time: 15:34:10 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test branch_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 88 instructions, expecting 33 register writes and 4 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 2120000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 2120000: uvm_test_top.sb [SB] checked 33 register writes and 4 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 2120000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 2120 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 94.44 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:34:14 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 2 work.tb_top "+UVM_TESTNAME=branch_test" 
+# Start time: 15:34:14 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test branch_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 48 instructions, expecting 22 register writes and 3 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1320000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1320000: uvm_test_top.sb [SB] checked 22 register writes and 3 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1320000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1320 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 90.88 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:34:18 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 3 work.tb_top "+UVM_TESTNAME=branch_test" 
+# Start time: 15:34:18 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test branch_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 63 instructions, expecting 27 register writes and 6 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1440000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1440000: uvm_test_top.sb [SB] checked 27 register writes and 6 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1440000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1440 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 92.59 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:34:23 on Nov 21,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 4 work.tb_top "+UVM_TESTNAME=branch_test" 
+# Start time: 15:34:23 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test branch_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 54 instructions, expecting 28 register writes and 1 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1340000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1340000: uvm_test_top.sb [SB] checked 28 register writes and 1 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1340000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1340 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 95.62 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:34:27 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 5 work.tb_top "+UVM_TESTNAME=branch_test" 
+# Start time: 15:34:27 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test branch_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 94 instructions, expecting 40 register writes and 3 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 2420000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 2420000: uvm_test_top.sb [SB] checked 40 register writes and 3 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 2420000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 2420 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 94.85 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:34:33 on Nov 21,2026, Elapsed time: 0:00:06
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 6 work.tb_top "+UVM_TESTNAME=branch_test" 
+# Start time: 15:34:33 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test branch_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 101 instructions, expecting 48 register writes and 5 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 2580000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 2580000: uvm_test_top.sb [SB] checked 48 register writes and 5 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 2580000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 2580 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 98.48 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:34:37 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 7 work.tb_top "+UVM_TESTNAME=branch_test" 
+# Start time: 15:34:37 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test branch_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 61 instructions, expecting 22 register writes and 4 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1560000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1560000: uvm_test_top.sb [SB] checked 22 register writes and 4 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1560000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1560 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 93.84 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:34:42 on Nov 21,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 8 work.tb_top "+UVM_TESTNAME=branch_test" 
+# Start time: 15:34:42 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test branch_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 107 instructions, expecting 44 register writes and 8 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 2540000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 2540000: uvm_test_top.sb [SB] checked 44 register writes and 8 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 2540000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 2540 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 96.63 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:34:47 on Nov 21,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 9 work.tb_top "+UVM_TESTNAME=branch_test" 
+# Start time: 15:34:47 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test branch_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 85 instructions, expecting 43 register writes and 4 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 2300000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 2300000: uvm_test_top.sb [SB] checked 43 register writes and 4 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 2300000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 2300 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 96.46 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:34:51 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 10 work.tb_top "+UVM_TESTNAME=branch_test" 
+# Start time: 15:34:51 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test branch_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 58 instructions, expecting 32 register writes and 2 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1680000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1680000: uvm_test_top.sb [SB] checked 32 register writes and 2 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1680000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1680 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 90.88 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:34:56 on Nov 21,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 11 work.tb_top "+UVM_TESTNAME=branch_test" 
+# Start time: 15:34:56 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test branch_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 81 instructions, expecting 36 register writes and 4 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 2160000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 2160000: uvm_test_top.sb [SB] checked 36 register writes and 4 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 2160000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 2160 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 95.02 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:35:01 on Nov 21,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 12 work.tb_top "+UVM_TESTNAME=branch_test" 
+# Start time: 15:35:01 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test branch_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 73 instructions, expecting 32 register writes and 9 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1680000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1680000: uvm_test_top.sb [SB] checked 32 register writes and 9 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1680000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1680 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 93.10 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:35:06 on Nov 21,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 13 work.tb_top "+UVM_TESTNAME=branch_test" 
+# Start time: 15:35:06 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test branch_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 81 instructions, expecting 31 register writes and 3 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 2140000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 2140000: uvm_test_top.sb [SB] checked 31 register writes and 3 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 2140000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 2140 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 96.97 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:35:10 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 14 work.tb_top "+UVM_TESTNAME=branch_test" 
+# Start time: 15:35:11 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test branch_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 104 instructions, expecting 46 register writes and 4 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 2460000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 2460000: uvm_test_top.sb [SB] checked 46 register writes and 4 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 2460000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 2460 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 96.46 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:35:15 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 15 work.tb_top "+UVM_TESTNAME=branch_test" 
+# Start time: 15:35:15 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test branch_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 61 instructions, expecting 25 register writes and 5 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1520000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1520000: uvm_test_top.sb [SB] checked 25 register writes and 5 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1520000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1520 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 87.17 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:35:19 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 16 work.tb_top "+UVM_TESTNAME=branch_test" 
+# Start time: 15:35:19 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test branch_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 81 instructions, expecting 37 register writes and 2 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 2040000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 2040000: uvm_test_top.sb [SB] checked 37 register writes and 2 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 2040000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 2040 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 96.87 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:35:23 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 17 work.tb_top "+UVM_TESTNAME=branch_test" 
+# Start time: 15:35:23 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test branch_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 69 instructions, expecting 27 register writes and 2 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 1760000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 1760000: uvm_test_top.sb [SB] checked 27 register writes and 2 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 1760000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 1760 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 93.43 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:35:27 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 18 work.tb_top "+UVM_TESTNAME=branch_test" 
+# Start time: 15:35:27 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test branch_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 98 instructions, expecting 54 register writes and 2 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 2540000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 2540000: uvm_test_top.sb [SB] checked 54 register writes and 2 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 2540000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 2540 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 98.48 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:35:31 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 19 work.tb_top "+UVM_TESTNAME=branch_test" 
+# Start time: 15:35:31 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test branch_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 99 instructions, expecting 53 register writes and 1 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 2540000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 2540000: uvm_test_top.sb [SB] checked 53 register writes and 1 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 2540000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 2540 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 95.45 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:35:36 on Nov 21,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+# vsim -quiet -coverage -onfinish stop -L /home/eda/siemens/questasim/questasim/linux_x86_64/../uvm-1.2 -voptargs="+acc +cover" -sv_seed 20 work.tb_top "+UVM_TESTNAME=branch_test" 
+# Start time: 15:35:36 on Nov 21,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test branch_test...
+# UVM_INFO mips_uvm_pkg.sv(267) @ 1000: uvm_test_top [TEST] 104 instructions, expecting 49 register writes and 7 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_objection.svh(1270) @ 2440000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO mips_uvm_pkg.sv(199) @ 2440000: uvm_test_top.sb [SB] checked 49 register writes and 7 stores
+# UVM_INFO verilog_src/uvm-1.2/src/base/uvm_report_server.svh(847) @ 2440000: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# Quit count :     0 of     5
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# 
+# ------------------------------------------------------------
+#  TEST PASSED
+# ------------------------------------------------------------
+# ** Note: $finish    : tb_top.sv(77)
+#    Time: 2440 ns  Iteration: 69  Instance: /tb_top
+# Break in Module tb_top at tb_top.sv line 77
+# Stopped at tb_top.sv line 77
+# ------------------------------------------------------------
+#  functional coverage, THIS RUN ONLY : 97.98 %
+#  (one seed is not meant to reach 100% -- the number that
+#   matters is the merged one from the whole regression)
+# End time: 15:35:40 on Nov 21,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vcover 2021.2_1 Coverage Utility 2021.05 May 15 2021
+# Start time: 15:35:40 on Nov 21,2026
+# vcover merge cov/merged.ucdb cov/random_test_1.ucdb cov/hazard_test_1.ucdb cov/branch_test_1.ucdb cov/random_test_2.ucdb cov/random_test_3.ucdb cov/random_test_4.ucdb cov/random_test_5.ucdb cov/random_test_6.ucdb cov/random_test_7.ucdb cov/random_test_8.ucdb cov/random_test_9.ucdb cov/random_test_10.ucdb cov/random_test_11.ucdb cov/random_test_12.ucdb cov/random_test_13.ucdb cov/random_test_14.ucdb cov/random_test_15.ucdb cov/random_test_16.ucdb cov/random_test_17.ucdb cov/random_test_18.ucdb cov/random_test_19.ucdb cov/random_test_20.ucdb cov/hazard_test_2.ucdb cov/hazard_test_3.ucdb cov/hazard_test_4.ucdb cov/hazard_test_5.ucdb cov/hazard_test_6.ucdb cov/hazard_test_7.ucdb cov/hazard_test_8.ucdb cov/hazard_test_9.ucdb cov/hazard_test_10.ucdb cov/hazard_test_11.ucdb cov/hazard_test_12.ucdb cov/hazard_test_13.ucdb cov/hazard_test_14.ucdb cov/hazard_test_15.ucdb cov/hazard_test_16.ucdb cov/hazard_test_17.ucdb cov/hazard_test_18.ucdb cov/hazard_test_19.ucdb cov/hazard_test_20.ucdb cov/branch_test_2.ucdb cov/branch_test_3.ucdb cov/branch_test_4.ucdb cov/branch_test_5.ucdb cov/branch_test_6.ucdb cov/branch_test_7.ucdb cov/branch_test_8.ucdb cov/branch_test_9.ucdb cov/branch_test_10.ucdb cov/branch_test_11.ucdb cov/branch_test_12.ucdb cov/branch_test_13.ucdb cov/branch_test_14.ucdb cov/branch_test_15.ucdb cov/branch_test_16.ucdb cov/branch_test_17.ucdb cov/branch_test_18.ucdb cov/branch_test_19.ucdb cov/branch_test_20.ucdb 
+# QuestaSim-64 vcover 2021.2_1 Coverage Utility 2021.05 May 15 2021
+# Merging file cov/random_test_1.ucdb
+# Merging file cov/hazard_test_1.ucdb
+# Merging file cov/branch_test_1.ucdb
+# Merging file cov/random_test_2.ucdb
+# Merging file cov/random_test_3.ucdb
+# Merging file cov/random_test_4.ucdb
+# Merging file cov/random_test_5.ucdb
+# Merging file cov/random_test_6.ucdb
+# Merging file cov/random_test_7.ucdb
+# Merging file cov/random_test_8.ucdb
+# Merging file cov/random_test_9.ucdb
+# Merging file cov/random_test_10.ucdb
+# Merging file cov/random_test_11.ucdb
+# Merging file cov/random_test_12.ucdb
+# Merging file cov/random_test_13.ucdb
+# Merging file cov/random_test_14.ucdb
+# Merging file cov/random_test_15.ucdb
+# Merging file cov/random_test_16.ucdb
+# Merging file cov/random_test_17.ucdb
+# Merging file cov/random_test_18.ucdb
+# Merging file cov/random_test_19.ucdb
+# Merging file cov/random_test_20.ucdb
+# Merging file cov/hazard_test_2.ucdb
+# Merging file cov/hazard_test_3.ucdb
+# Merging file cov/hazard_test_4.ucdb
+# Merging file cov/hazard_test_5.ucdb
+# Merging file cov/hazard_test_6.ucdb
+# Merging file cov/hazard_test_7.ucdb
+# Merging file cov/hazard_test_8.ucdb
+# Merging file cov/hazard_test_9.ucdb
+# Merging file cov/hazard_test_10.ucdb
+# Merging file cov/hazard_test_11.ucdb
+# Merging file cov/hazard_test_12.ucdb
+# Merging file cov/hazard_test_13.ucdb
+# Merging file cov/hazard_test_14.ucdb
+# Merging file cov/hazard_test_15.ucdb
+# Merging file cov/hazard_test_16.ucdb
+# Merging file cov/hazard_test_17.ucdb
+# Merging file cov/hazard_test_18.ucdb
+# Merging file cov/hazard_test_19.ucdb
+# Merging file cov/hazard_test_20.ucdb
+# Merging file cov/branch_test_2.ucdb
+# Merging file cov/branch_test_3.ucdb
+# Merging file cov/branch_test_4.ucdb
+# Merging file cov/branch_test_5.ucdb
+# Merging file cov/branch_test_6.ucdb
+# Merging file cov/branch_test_7.ucdb
+# Merging file cov/branch_test_8.ucdb
+# Merging file cov/branch_test_9.ucdb
+# Merging file cov/branch_test_10.ucdb
+# Merging file cov/branch_test_11.ucdb
+# Merging file cov/branch_test_12.ucdb
+# Merging file cov/branch_test_13.ucdb
+# Merging file cov/branch_test_14.ucdb
+# Merging file cov/branch_test_15.ucdb
+# Merging file cov/branch_test_16.ucdb
+# Merging file cov/branch_test_17.ucdb
+# Merging file cov/branch_test_18.ucdb
+# Merging file cov/branch_test_19.ucdb
+# Merging file cov/branch_test_20.ucdb
+# Writing merged result to cov/merged.ucdb
+# 
+# End time: 15:35:41 on Nov 21,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vcover 2021.2_1 Coverage Utility 2021.05 May 15 2021
+# Start time: 15:35:41 on Nov 21,2026
+# vcover report -details -cvg cov/merged.ucdb -output cov/coverage.txt 
+# End time: 15:35:41 on Nov 21,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ============================================================
+#  60 / 60 runs passed
+#  coverage report : cov/coverage.txt
+# ============================================================
