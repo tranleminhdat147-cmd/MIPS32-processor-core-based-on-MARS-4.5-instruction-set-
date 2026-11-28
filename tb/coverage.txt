@@ -1,0 +1,330 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /tb_top/dut/u_coverage
+=== Design Unit: work.mips_coverage
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na    99.49%
+        Coverpoints/Crosses          9        na        na        na
+            Covergroup Bins         65        64         1    98.46%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /tb_top/dut/u_coverage/cg_cpu                    99.49%        100          -    Uncovered            
+    covered/total bins:                                    64         65          -                      
+    missing/total bins:                                     1         65          -                      
+    % Hit:                                             98.46%        100          -                      
+    Coverpoint cp_opcode                              100.00%        100          -    Covered              
+        covered/total bins:                                11         11          -                      
+        missing/total bins:                                 0         11          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_funct                               100.00%        100          -    Covered              
+        covered/total bins:                                10         10          -                      
+        missing/total bins:                                 0         10          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_stall                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_branch                              100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_jump                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_mem                                 100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross x_opcode_stall                               95.45%        100          -    Uncovered            
+        covered/total bins:                                21         22          -                      
+        missing/total bins:                                 1         22          -                      
+        % Hit:                                         95.45%        100          -                      
+    Cross x_branch_stall                              100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross x_jump_branch                               100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb_top/dut/u_coverage/cov       99.49%        100          -    Uncovered            
+    covered/total bins:                                    64         65          -                      
+    missing/total bins:                                     1         65          -                      
+    % Hit:                                             98.46%        100          -                      
+    Coverpoint cp_opcode                              100.00%        100          -    Covered              
+        covered/total bins:                                11         11          -                      
+        missing/total bins:                                 0         11          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin rtype                                       27053          1          -    Covered              
+        bin addi                                         1295          1          -    Covered              
+        bin andi                                         1321          1          -    Covered              
+        bin ori                                          1348          1          -    Covered              
+        bin xori                                         1318          1          -    Covered              
+        bin slti                                         1251          1          -    Covered              
+        bin lw                                           4035          1          -    Covered              
+        bin sw                                           4435          1          -    Covered              
+        bin beq                                          4764          1          -    Covered              
+        bin bne                                          4735          1          -    Covered              
+        bin j                                            3885          1          -    Covered              
+        default bin other                                   0                     -    ZERO                 
+    Coverpoint cp_funct                               100.00%        100          -    Covered              
+        covered/total bins:                                10         10          -                      
+        missing/total bins:                                 0         10          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin f_add                                        1864          1          -    Covered              
+        bin f_sub                                        1775          1          -    Covered              
+        bin f_and                                        1848          1          -    Covered              
+        bin f_or                                         1741          1          -    Covered              
+        bin f_nor                                        1879          1          -    Covered              
+        bin f_xor                                        1767          1          -    Covered              
+        bin f_slt                                        1949          1          -    Covered              
+        bin f_mul                                        1823          1          -    Covered              
+        bin f_sll                                        9138          1          -    Covered              
+        bin f_srl                                        3269          1          -    Covered              
+        default bin f_other                                 0                     -    ZERO                 
+    Coverpoint cp_stall                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin stalled                                     22994          1          -    Covered              
+        bin running                                     32446          1          -    Covered              
+    Coverpoint cp_branch                              100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        ignore_bin impossible                               0                     -    ZERO                 
+        bin no_branch                                   50994          1          -    Covered              
+        bin not_taken                                    2187          1          -    Covered              
+        bin taken                                        2259          1          -    Covered              
+    Coverpoint cp_jump                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin jumped                                       3885          1          -    Covered              
+        bin not_jumped                                  51555          1          -    Covered              
+    Coverpoint cp_mem                                 100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        illegal_bin both                                    0                     -    ZERO                 
+        bin none                                        51722          1          -    Covered              
+        bin load                                         1839          1          -    Covered              
+        bin store                                        1879          1          -    Covered              
+    Cross x_opcode_stall                               95.45%        100          -    Uncovered            
+        covered/total bins:                                21         22          -                      
+        missing/total bins:                                 1         22          -                      
+        % Hit:                                         95.45%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <xori,running>                            669          1          -    Covered              
+            bin <xori,stalled>                            649          1          -    Covered              
+            bin <ori,stalled>                             681          1          -    Covered              
+            bin <addi,stalled>                            640          1          -    Covered              
+            bin <j,running>                              3885          1          -    Covered              
+            bin <bne,running>                            2626          1          -    Covered              
+            bin <beq,running>                            2607          1          -    Covered              
+            bin <sw,running>                             2085          1          -    Covered              
+            bin <lw,running>                             2030          1          -    Covered              
+            bin <slti,running>                            637          1          -    Covered              
+            bin <ori,running>                             667          1          -    Covered              
+            bin <andi,running>                            662          1          -    Covered              
+            bin <addi,running>                            655          1          -    Covered              
+            bin <rtype,running>                         15923          1          -    Covered              
+            bin <bne,stalled>                            2109          1          -    Covered              
+            bin <beq,stalled>                            2157          1          -    Covered              
+            bin <sw,stalled>                             2350          1          -    Covered              
+            bin <lw,stalled>                             2005          1          -    Covered              
+            bin <slti,stalled>                            614          1          -    Covered              
+            bin <andi,stalled>                            659          1          -    Covered              
+            bin <rtype,stalled>                         11130          1          -    Covered              
+            bin <j,stalled>                                 0          1          1    ZERO                 
+    Cross x_branch_stall                              100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <taken,running>                          1372          1          -    Covered              
+            bin <not_taken,running>                      1357          1          -    Covered              
+            bin <no_branch,running>                     29717          1          -    Covered              
+            bin <taken,stalled>                           887          1          -    Covered              
+            bin <not_taken,stalled>                       830          1          -    Covered              
+            bin <no_branch,stalled>                     21277          1          -    Covered              
+    Cross x_jump_branch                               100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <jumped,taken>                            217          1          -    Covered              
+            bin <jumped,not_taken>                        208          1          -    Covered              
+            bin <not_jumped,taken>                       2042          1          -    Covered              
+            bin <not_jumped,not_taken>                   1979          1          -    Covered              
+            bin <not_jumped,no_branch>                  47534          1          -    Covered              
+            bin <jumped,no_branch>                       3460          1          -    Covered              
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /tb_top/dut/u_coverage/cg_cpu                    99.49%        100          -    Uncovered            
+    covered/total bins:                                    64         65          -                      
+    missing/total bins:                                     1         65          -                      
+    % Hit:                                             98.46%        100          -                      
+    Coverpoint cp_opcode                              100.00%        100          -    Covered              
+        covered/total bins:                                11         11          -                      
+        missing/total bins:                                 0         11          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_funct                               100.00%        100          -    Covered              
+        covered/total bins:                                10         10          -                      
+        missing/total bins:                                 0         10          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_stall                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_branch                              100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_jump                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cp_mem                                 100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross x_opcode_stall                               95.45%        100          -    Uncovered            
+        covered/total bins:                                21         22          -                      
+        missing/total bins:                                 1         22          -                      
+        % Hit:                                         95.45%        100          -                      
+    Cross x_branch_stall                              100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross x_jump_branch                               100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb_top/dut/u_coverage/cov       99.49%        100          -    Uncovered            
+    covered/total bins:                                    64         65          -                      
+    missing/total bins:                                     1         65          -                      
+    % Hit:                                             98.46%        100          -                      
+    Coverpoint cp_opcode                              100.00%        100          -    Covered              
+        covered/total bins:                                11         11          -                      
+        missing/total bins:                                 0         11          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin rtype                                       27053          1          -    Covered              
+        bin addi                                         1295          1          -    Covered              
+        bin andi                                         1321          1          -    Covered              
+        bin ori                                          1348          1          -    Covered              
+        bin xori                                         1318          1          -    Covered              
+        bin slti                                         1251          1          -    Covered              
+        bin lw                                           4035          1          -    Covered              
+        bin sw                                           4435          1          -    Covered              
+        bin beq                                          4764          1          -    Covered              
+        bin bne                                          4735          1          -    Covered              
+        bin j                                            3885          1          -    Covered              
+        default bin other                                   0                     -    ZERO                 
+    Coverpoint cp_funct                               100.00%        100          -    Covered              
+        covered/total bins:                                10         10          -                      
+        missing/total bins:                                 0         10          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin f_add                                        1864          1          -    Covered              
+        bin f_sub                                        1775          1          -    Covered              
+        bin f_and                                        1848          1          -    Covered              
+        bin f_or                                         1741          1          -    Covered              
+        bin f_nor                                        1879          1          -    Covered              
+        bin f_xor                                        1767          1          -    Covered              
+        bin f_slt                                        1949          1          -    Covered              
+        bin f_mul                                        1823          1          -    Covered              
+        bin f_sll                                        9138          1          -    Covered              
+        bin f_srl                                        3269          1          -    Covered              
+        default bin f_other                                 0                     -    ZERO                 
+    Coverpoint cp_stall                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin stalled                                     22994          1          -    Covered              
+        bin running                                     32446          1          -    Covered              
+    Coverpoint cp_branch                              100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        ignore_bin impossible                               0                     -    ZERO                 
+        bin no_branch                                   50994          1          -    Covered              
+        bin not_taken                                    2187          1          -    Covered              
+        bin taken                                        2259          1          -    Covered              
+    Coverpoint cp_jump                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin jumped                                       3885          1          -    Covered              
+        bin not_jumped                                  51555          1          -    Covered              
+    Coverpoint cp_mem                                 100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        illegal_bin both                                    0                     -    ZERO                 
+        bin none                                        51722          1          -    Covered              
+        bin load                                         1839          1          -    Covered              
+        bin store                                        1879          1          -    Covered              
+    Cross x_opcode_stall                               95.45%        100          -    Uncovered            
+        covered/total bins:                                21         22          -                      
+        missing/total bins:                                 1         22          -                      
+        % Hit:                                         95.45%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <xori,running>                            669          1          -    Covered              
+            bin <xori,stalled>                            649          1          -    Covered              
+            bin <ori,stalled>                             681          1          -    Covered              
+            bin <addi,stalled>                            640          1          -    Covered              
+            bin <j,running>                              3885          1          -    Covered              
+            bin <bne,running>                            2626          1          -    Covered              
+            bin <beq,running>                            2607          1          -    Covered              
+            bin <sw,running>                             2085          1          -    Covered              
+            bin <lw,running>                             2030          1          -    Covered              
+            bin <slti,running>                            637          1          -    Covered              
+            bin <ori,running>                             667          1          -    Covered              
+            bin <andi,running>                            662          1          -    Covered              
+            bin <addi,running>                            655          1          -    Covered              
+            bin <rtype,running>                         15923          1          -    Covered              
+            bin <bne,stalled>                            2109          1          -    Covered              
+            bin <beq,stalled>                            2157          1          -    Covered              
+            bin <sw,stalled>                             2350          1          -    Covered              
+            bin <lw,stalled>                             2005          1          -    Covered              
+            bin <slti,stalled>                            614          1          -    Covered              
+            bin <andi,stalled>                            659          1          -    Covered              
+            bin <rtype,stalled>                         11130          1          -    Covered              
+            bin <j,stalled>                                 0          1          1    ZERO                 
+    Cross x_branch_stall                              100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <taken,running>                          1372          1          -    Covered              
+            bin <not_taken,running>                      1357          1          -    Covered              
+            bin <no_branch,running>                     29717          1          -    Covered              
+            bin <taken,stalled>                           887          1          -    Covered              
+            bin <not_taken,stalled>                       830          1          -    Covered              
+            bin <no_branch,stalled>                     21277          1          -    Covered              
+    Cross x_jump_branch                               100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <jumped,taken>                            217          1          -    Covered              
+            bin <jumped,not_taken>                        208          1          -    Covered              
+            bin <not_jumped,taken>                       2042          1          -    Covered              
+            bin <not_jumped,not_taken>                   1979          1          -    Covered              
+            bin <not_jumped,no_branch>                  47534          1          -    Covered              
+            bin <jumped,no_branch>                       3460          1          -    Covered              
+
+TOTAL COVERGROUP COVERAGE: 99.49%  COVERGROUP TYPES: 1
+
+Total Coverage By Instance (filtered view): 99.49%
+
